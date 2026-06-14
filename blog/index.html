@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的 GitHub 博客实验</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 40px auto;
+            max-width: 800px;
+            padding: 0 20px;
+            background-color: #f4f4f4;
+        }
+        .post-container {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="post-container">
+        <h1>欢迎来到我的博客</h1>
+        <p>这是利用 GitHub Pages 托管的静态页面实验测试。</p>
+
+        <h2>1. 绝对路径图片展示</h2>
+        <p>下面这张图片使用的是互联网上的绝对路径（http/https）：</p>
+        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="绝对路径图片 - GitHub Logo">
+
+        <h2>2. 相对路径图片展示</h2>
+        <p>下面这张图片使用的是项目内的相对路径（指向上一级目录中的 image 文件夹）：</p>
+        <img src="../image/1.png" alt="相对路径图片 - 本地上传测试图">
+    </div>
+</body>
+</html>
